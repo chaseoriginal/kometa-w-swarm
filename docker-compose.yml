@@ -1,6 +1,6 @@
 services:
   kometa:
-    image: lscr.io/linuxserver/kometa:latest@sha256:0fa9be58f6149d59f6a5ada0c80ba56c38ac6e4b6c12eea70c54b9be4d3d2073
+    image: lscr.io/linuxserver/kometa:latest@sha256:9a981759205521ae52e41d5e1a68e4972713f2ea98687530d919ae8d51870452
     container_name: kometa-w-swarm_kometa
     environment:
     - PUID=1000
